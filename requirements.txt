@@ -1,0 +1,7 @@
+# Install PyTorch + torchvision first, with CUDA, using the selector at https://pytorch.org/get-started/locally/
+torch
+torchvision
+ncps
+numpy
+pillow
+matplotlib

@@ -1,0 +1,27 @@
+{
+ "seq": "creek",
+ "start": 0,
+ "frames": 120,
+ "pattern": [
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "ok",
+  "noisy",
+  "noisy",
+  "noisy",
+  "lost",
+  "lost",
+  "lost",
+  "lost",
+  "ok",
+  "ok",
+  "ok"
+ ],
+ "pixel_accuracy": {
+  "perframe": 53.864895833333335,
+  "grudt": 55.22119791666667,
+  "cfc": 55.354915364583334
+ }
+}

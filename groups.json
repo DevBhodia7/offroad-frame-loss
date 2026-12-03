@@ -1,0 +1,13 @@
+{
+  "_note": "Six navigability groups after GA-Nav (Guan et al., 2022). CHECK this mapping against GA-Nav's tools/convert_datasets/rugd_relabel6.py before reporting results.",
+  "names": ["background", "smooth", "rough", "bumpy", "forbidden", "obstacle"],
+  "classes": {
+    "void": 0, "sky": 0, "sign": 0,
+    "concrete": 1, "asphalt": 1,
+    "gravel": 2, "grass": 2, "dirt": 2, "sand": 2, "mulch": 2,
+    "rock": 3, "rock-bed": 3,
+    "water": 4,
+    "tree": 5, "pole": 5, "vehicle": 5, "container/generic-object": 5, "building": 5, "log": 5,
+    "bicycle": 5, "person": 5, "fence": 5, "bush": 5, "picnic-table": 5, "bridge": 5
+  }
+}

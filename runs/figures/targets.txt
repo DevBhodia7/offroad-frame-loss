@@ -1,0 +1,16 @@
+Targets from the paper, checked against the test results (mean over seeds, mIoU in points)
+
+[regular] Target 1: CfC full rate 51.54, at 50% 48.45, drop 3.09 (target: 2 or less) -> NOT MET
+[regular] Target 2: CfC 48.45 against GRU+time 48.19, gap +0.26 (target: +3 or more) -> NOT MET
+[random] Target 1: CfC full rate 51.54, at 50% 47.49, drop 4.05 (target: 2 or less) -> NOT MET
+[random] Target 2: CfC 47.49 against GRU+time 47.24, gap +0.24 (target: +3 or more) -> NOT MET
+[burst] Target 1: CfC full rate 51.54, at 50% 46.14, drop 5.40 (target: 2 or less) -> NOT MET
+[burst] Target 2: CfC 46.14 against GRU+time 46.06, gap +0.08 (target: +3 or more) -> NOT MET
+
+Target 3 [Per-frame (CNN only), 50% regular]: calibration error 10.69 -> 12.50 (lower is better); error detection AUROC 0.612 -> 0.623 (higher is better)
+Target 3 [GRU, 50% regular]: calibration error 11.71 -> 11.71 (lower is better); error detection AUROC 0.637 -> 0.637 (higher is better)
+Target 3 [GRU + elapsed time, 50% regular]: calibration error 11.08 -> 9.22 (lower is better); error detection AUROC 0.646 -> 0.646 (higher is better)
+Target 3 [CfC + elapsed time, 50% regular]: calibration error 10.73 -> 9.81 (lower is better); error detection AUROC 0.651 -> 0.652 (higher is better)
+
+Seeds per model: cfc=3, gru=3, grudt=3, perframe=3
+With fewer than 3 seeds, treat differences of a point or two as noise.

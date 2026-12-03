@@ -1,0 +1,6 @@
+{
+  "_note": "Sequence-level split (no frames from one drive in two splits). CHECK against the RUGD paper: it reports about 64% train, 10% val, 26% test. prep_rugd.py prints the shares you actually get.",
+  "train": ["park-2", "trail", "trail-3", "trail-4", "trail-6", "trail-9", "trail-10", "trail-11", "trail-12", "trail-14", "trail-15", "village"],
+  "val": ["park-8", "trail-5"],
+  "test": ["creek", "park-1", "trail-7", "trail-13"]
+}

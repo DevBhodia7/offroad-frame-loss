@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Data and checkpoints stay local
+data/
+smoke/
+*.pt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
